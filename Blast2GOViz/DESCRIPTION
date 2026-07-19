@@ -1,0 +1,54 @@
+Package: Blast2GOViz
+Type: Package
+Title: Publication-Quality Visualization and Analysis of Blast2GO Functional Annotation
+Version: 0.1.0
+Authors@R:
+    person(
+        given = "Mohd Noor",
+        family = "Mat Isa",
+        role = c("aut", "cre"),
+        email = "iemno72@gmail.com",
+        comment = c(ORCID = "0000-0001-6426-9832")
+    )
+Maintainer: Mohd Noor Mat Isa <emno72@gmail.com>
+Description: Blast2GOViz provides an integrated toolkit for importing,
+    validating, summarizing, visualizing and reporting Blast2GO functional
+    annotation results. The package generates publication-quality figures,
+    statistical summaries, interactive visualizations, and automated reports
+    suitable for genome, transcriptome and metagenome annotation studies.
+License: GPL-3
+URL: https://github.com/mgvi-nibm/Blast2GOViz
+BugReports: https://github.com/mgvi-nibm/Blast2GOViz/issues
+Encoding: UTF-8
+LazyData: true
+Depends:
+    R (>= 4.2.0)
+Imports:
+    cli,
+    dplyr,
+    fs,
+    ggplot2,
+    glue,
+    magrittr,
+    methods,
+    purrr,
+    readr,
+    readxl,
+    rlang,
+    scales,
+    stringr,
+    tibble,
+    tidyr,
+    tools,
+    utils
+Suggests:
+    covr,
+    knitr,
+    rmarkdown,
+    roxygen2,
+    testthat (>= 3.0.0)
+VignetteBuilder:
+    knitr
+Config/testthat/edition: 3
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3

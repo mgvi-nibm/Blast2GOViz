@@ -1,0 +1,10 @@
+^.*\.Rproj$
+^\.Rproj\.user$
+^README\.Rmd$
+^cran-comments\.md$
+^LICENSE\.md$
+^docs$
+^pkgdown$
+^\.github$
+^data-raw$
+^inst/doc$
