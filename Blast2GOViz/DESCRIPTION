@@ -7,7 +7,7 @@ Authors@R:
         given = "Mohd Noor",
         family = "Mat Isa",
         role = c("aut", "cre"),
-        email = "iemno72@gmail.com",
+        email = "emno72@gmail.com",
         comment = c(ORCID = "0000-0001-6426-9832")
     )
 Maintainer: Mohd Noor Mat Isa <emno72@gmail.com>
@@ -16,31 +16,24 @@ Description: Blast2GOViz provides an integrated toolkit for importing,
     annotation results. The package generates publication-quality figures,
     statistical summaries, interactive visualizations, and automated reports
     suitable for genome, transcriptome and metagenome annotation studies.
-License: GPL-3
+License: GPL-3 + file LICENSE
 URL: https://github.com/mgvi-nibm/Blast2GOViz
 BugReports: https://github.com/mgvi-nibm/Blast2GOViz/issues
 Encoding: UTF-8
-LazyData: true
 Depends:
-    R (>= 4.2.0)
+    R (>= 4.3.0)
 Imports:
     cli,
     dplyr,
-    fs,
     ggplot2,
-    glue,
-    magrittr,
-    methods,
-    purrr,
     readr,
     readxl,
-    rlang,
-    scales,
     stringr,
     tibble,
     tidyr,
     tools,
-    utils
+    utils,
+    svglite
 Suggests:
     covr,
     knitr,
